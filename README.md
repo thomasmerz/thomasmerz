@@ -19,11 +19,11 @@
 ---
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4179](https://github.com/thomasmerz/upptime/issues/4179#issuecomment-7280049054) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
-2. 🔒 Closed issue [#4179](https://github.com/thomasmerz/upptime/issues/4179) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
-3. 🔒 Closed issue [#4180](https://github.com/thomasmerz/upptime/issues/4180) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
-4. 🗣 Commented on [#4180](https://github.com/thomasmerz/upptime/issues/4180#issuecomment-7279975136) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
-5. ❗ Opened issue [#4180](https://github.com/thomasmerz/upptime/issues/4180) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
+1. 🗣 Commented on [#4183](https://github.com/thomasmerz/upptime/issues/4183#issuecomment-7315617854) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
+2. 🔒 Closed issue [#4183](https://github.com/thomasmerz/upptime/issues/4183) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
+3. 🔒 Closed issue [#4182](https://github.com/thomasmerz/upptime/issues/4182) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
+4. 🗣 Commented on [#4182](https://github.com/thomasmerz/upptime/issues/4182#issuecomment-7315613550) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
+5. ℹ️ Assigned issue [#4183](https://github.com/thomasmerz/upptime/issues/4183) in [thomasmerz/upptime](https://github.com/thomasmerz/upptime)
 <!--END_SECTION:activity-->
 
 ---
