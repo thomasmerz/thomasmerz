@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 588kb of code in 522 edited files across 216 commits</small>
+                <small>estimation from 1.29mb of code in 1392 edited files across 404 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="433.1037807445026" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="433.1037807445026" y="0" width="26.89621925549738" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="430.1311927699216" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="430.1311927699216" y="0" width="29.868807230078396" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,8 +35,8 @@
                                 HTML
                             </div>
                             <small>
-                                <div>2.89k lines</div>
-                                <div>197 kB</div>
+                                <div>11.4k lines</div>
+                                <div>823 kB</div>
                             </small>
                         </div>
                     </section>
@@ -49,8 +49,8 @@
                                 Shell
                             </div>
                             <small>
-                                <div>369 lines</div>
-                                <div>12.2 kB</div>
+                                <div>1.31k lines</div>
+                                <div>57.1 kB</div>
                             </small>
                         </div>
                     </section>
